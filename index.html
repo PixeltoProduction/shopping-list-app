@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping List App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-gray-100 flex items-start justify-center p-24">
+    <main class="bg-white p-6 rounded-xl shadow-md w-full max-w-md space-y-4">
+      <h1 class="text-2xl font-bold text-gray-800 text-center">
+        Shopping List
+      </h1>
+
+      <div class="flex gap-2">
+        <input
+          id="item-input"
+          type="text"
+          placeholder="Add an item"
+          class="flex-grow border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+        <button
+          id="add-item"
+          class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition"
+        >
+          Add
+        </button>
+      </div>
+
+      <p id="empty-message" class="text-gray-500 text-center">
+        No items on your shopping list.
+      </p>
+
+      <ul id="shopping-list" class="space-y-2"></ul>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
